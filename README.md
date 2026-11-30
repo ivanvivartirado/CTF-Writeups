@@ -1,67 +1,17 @@
-# HTB-Writeups
+# CTF Writeups
 
-Bienvenido a mi repositorio de **Hack The Box Writeups** 🧠💻
+Resoluciones de máquinas de **Hack The Box** y notas sobre lo aprendido en el laboratorio.
 
-Aquí documento las máquinas, retos y aprendizajes que voy resolviendo en **Hack The Box (HTB)** con fines **educativos** y de **aprendizaje en ciberseguridad**.
+**Hack The Box:** [x1bit0](https://app.hackthebox.com/users/2215763)
 
----
+## Máquinas documentadas
 
-## 👤 Perfil de Hack The Box
+| Máquina | Sistema | Dificultad | Temas |
+| --- | --- | --- | --- |
+| [Cap](./Linux/Easy/Cap/Readme.md) | Linux | Fácil | Enumeración de servicios, análisis de tráfico y permisos en Linux |
 
-* **Usuario HTB:** `x1bit0`
-* **Plataforma:** Hack The Box
-* **Perfil público:** [https://app.hackthebox.com/users/2215763](https://app.hackthebox.com/users/2215763)
-* **Estado:** Activo, resolviendo máquinas y retos regularmente
+Los writeups se organizan por sistema y dificultad. Cada uno recoge las herramientas utilizadas, las observaciones del laboratorio y las conclusiones.
 
-🔗 Puedes visitar mi perfil directamente en Hack The Box desde el enlace superior.
+## Sobre el laboratorio
 
----
-
-## 📂 Contenido del repositorio
-
-El repositorio está organizado por máquinas y/o categorías. Cada writeup incluye, cuando aplica:
-
-* Enumeración
-* Explotación
-* Escalada de privilegios
-* Herramientas utilizadas
-* Notas y aprendizajes clave
-
-Ejemplo de estructura:
-
-```text
-HTB-Writeups/
-├── Easy/
-│   ├── Machine-Name/
-│   │   └── README.md
-├── Medium/
-├── Hard/
-└── Insane/
-```
-
----
-
-## ⚠️ Aviso legal
-
-Todo el contenido de este repositorio es **únicamente con fines educativos**.
-
-* No se promueve el uso malicioso de la información
-* Las máquinas de Hack The Box se resuelven **solo dentro de la plataforma** y bajo sus normas
-
----
-
-## 🚀 Objetivo
-
-* Mejorar mis habilidades en **pentesting y ciberseguridad**
-* Mantener un registro de aprendizaje
-* Compartir conocimiento con la comunidad
-
----
-
-## 🛠️ Herramientas frecuentes
-
-* Nmap
-* Python / Bash
-
----
-
+Las pruebas se realizan en máquinas autorizadas de Hack The Box con fines educativos.
